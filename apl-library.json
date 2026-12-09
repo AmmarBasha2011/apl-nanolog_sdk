@@ -1,20 +1,20 @@
 {
-  "name": "nanolog_sdk",
-  "package": "nanolog-sdk",
-  "version": "1.0.0",
-  "title": "مكتبة nanolog_sdk — مكتبة nanolog للغة APL للغة APL",
-  "description": "مكتبة nanolog للغة APL. كلمات عربية للغة APL تلف حزمة nanolog.",
-  "entry": "nanolog_sdk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nanolog-sdk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nanolog_sdk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nanolog_sdk"
+ "name": "nanolog_sdk",
+ "package": "nanolog-sdk",
+ "version": "1.0.0",
+ "title": "مكتبة nanolog_sdk للغة APL",
+ "description": "مكتبة nanolog للغة APL. كلمات عربية للغة APL تلف حزمة nanolog.",
+ "entry": "nanolog_sdk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nanolog-sdk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nanolog_sdk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nanolog_sdk"
 }
